@@ -74,6 +74,8 @@ A number guessing game built with programming logic.
 
 ### 🔹 Python Chatbot
 An interactive chatbot project using Python.
+### 🔹 Code Nova
+An interactive UI for learning languages
 
 Explore my repositories:
 [GitHub Repositories](https://github.com/safyanahmad327-coder?tab=repositories)
